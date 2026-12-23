@@ -1,0 +1,247 @@
+indicator_code,indicator_name,unit,year,value,source_url
+NY.GNP.MKTP.CD,GNI at Current Prices,Million US $,2020,526430605260,MACRO_Nigeria.xls
+NY.GNP.MKTP.CD,GNI at Current Prices,Million US $,2021,624993757960.0,MACRO_Nigeria.xls
+NY.GNP.MKTP.CD,GNI at Current Prices,Million US $,2022,656063634240.0,MACRO_Nigeria.xls
+NY.GNP.MKTP.CD,GNI at Current Prices,Million US $,2023,590216827550,MACRO_Nigeria.xls
+NY.GNP.MKTP.CD,GNI at Current Prices,Million US $,2024,397881907380,MACRO_Nigeria.xls
+NY.GNP.MKTP.CD,GNI at Current Prices,Million US $,2025,323037783520,MACRO_Nigeria.xls
+NY.GNP.PCAP.CD,GNI per Capita,US$,2020,2460,MACRO_Nigeria.xls
+NY.GNP.PCAP.CD,GNI per Capita,US$,2021,2860.0,MACRO_Nigeria.xls
+NY.GNP.PCAP.CD,GNI per Capita,US$,2022,2940.0,MACRO_Nigeria.xls
+NY.GNP.PCAP.CD,GNI per Capita,US$,2023,2590,MACRO_Nigeria.xls
+NY.GNP.PCAP.CD,GNI per Capita,US$,2024,1710,MACRO_Nigeria.xls
+NY.GNP.PCAP.CD,GNI per Capita,US$,2025,1360,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2020,594742249315.2367,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2001,74030397750.12671,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2002,95385852281.98581,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2005,176134042426.365,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2021,609963878046.8856,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2022,646912856892.0391,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2023,487347522602.15344,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2024,252090438283.26746,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2025,290907351467.7636,MACRO_Nigeria.xls
+NY.GDP.MKTP.CD,GDP at Current Prices,Million US $,2026,375625628667.72504,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2020,450925022249.2814,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2001,179212705212.16998,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2002,206684499896.548,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2005,258000820243.576,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2021,455926919513.1219,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2022,475617625773.09625,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2023,491440689673.9552,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2024,511404799763.49475,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2025,531929325663.3789,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD,GDP at 2010 Constant prices,Million US $,2026,553520788235.7202,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2020,-6.368898404667661,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2001,5.917684651472669,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2002,15.329155738067882,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2005,6.4385165249815515,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2021,1.109252540231708,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2022,4.318829491577688,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2023,3.3268455674112687,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2024,4.062364087675505,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2025,4.013362000000001,MACRO_Nigeria.xls
+NY.GDP.MKTP.KD.ZG,Real GDP Growth Rate,%,2026,4.059084831507292,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2020,-8.342423478882935,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2001,3.0792673206525336,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2002,12.21038628041002,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2005,3.5318371062894585,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2021,-0.9881270221413985,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2022,2.158314099488166,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2023,1.1812365739851884,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2024,1.917187522492796,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2025,1.8902907752703868,MACRO_Nigeria.xls
+NY.GDP.PCAP.KD.ZG,Real per Capita GDP Growth Rate,%,2026,1.9541180424597542,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2020,19.85380098521344,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2001,30.925889833109828,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2002,27.582509418853896,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2005,26.189589673272113,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2021,24.485803778738443,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2022,24.322030018797243,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2023,27.07192456160489,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2024,23.660560516925763,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2025,23.459667477039343,MACRO_Nigeria.xls
+NE.GDI.TOTL.ZS,Gross Domestic Investment,% GDP,2026,20.310964955347398,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2020,12.92579217053213,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2001,21.71720943337674,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2002,22.119953086261567,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2005,23.423351263923315,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2021,15.611723025329097,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2022,15.23713271347494,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2023,17.383353385548464,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2024,18.199504077298414,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2025,18.372170485821805,MACRO_Nigeria.xls
+NE.GDI.FPUB.ZS,Public Investment,% GDP,2026,15.90957349832101,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2020,18.38901499066791,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2001,15.280562459573826,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2002,10.64447328268041,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2005,19.62412836817224,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2021,18.69937457395997,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2022,18.63535563922852,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2023,18.86959021545652,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2024,23.611395544025143,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2025,23.298841998492144,MACRO_Nigeria.xls
+NY.GNS.TOTL.WEO.ZS,Gross National Savings,% GDP,2026,22.089426540932564,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2020,13.246023427659765,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2001,18.900000000000006,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2002,12.900000000000006,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2005,17.899999999989618,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2021,16.952845722160788,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2022,18.84718778432746,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2023,24.65955020311401,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2024,33.241659055274795,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2025,23.006600250000005,MACRO_Nigeria.xls
+FP.CPI.TOTL.ZG,Average Inflation (CPI),%,2026,15.920843419697349,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2020,359.208333333333,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2001,111.23125,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2002,120.578158333333,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2005,131.274333333333,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2021,398.880416666667,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2022,423.911363636364,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2023,644.352991452796,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2024,1478.96519740023,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2025,1517.787,MACRO_Nigeria.xls
+PA.NUS.FCRF,Exchange Rate (Annual Average),local currency/US$,2026,1362.649808,MACRO_Nigeria.xls
+FM.LBL.MONY.ZG,Monetary Growth (M2),%,2020,14.722927932111958,MACRO_Nigeria.xls
+FM.LBL.MONY.ZG,Monetary Growth (M2),%,2001,26.650162904910715,MACRO_Nigeria.xls
+FM.LBL.MONY.ZG,Monetary Growth (M2),%,2002,24.114293616029812,MACRO_Nigeria.xls
+FM.LBL.MONY.ZG,Monetary Growth (M2),%,2005,16.3931756248421,MACRO_Nigeria.xls
+FM.LBL.MONY.ZG,Monetary Growth (M2),%,2021,14.075512307461338,MACRO_Nigeria.xls
+FM.LBL.MONY.ZG,Monetary Growth (M2),%,2022,13.355441715533203,MACRO_Nigeria.xls
+FM.LBL.GDP.MQMY.ZS,Money and Quasi Money as % of GDP,%,2020,28.504228713289763,MACRO_Nigeria.xls
+FM.LBL.GDP.MQMY.ZS,Money and Quasi Money as % of GDP,%,2001,22.041996251513616,MACRO_Nigeria.xls
+FM.LBL.GDP.MQMY.ZS,Money and Quasi Money as % of GDP,%,2002,19.586507977753172,MACRO_Nigeria.xls
+FM.LBL.GDP.MQMY.ZS,Money and Quasi Money as % of GDP,%,2005,16.09106111363493,MACRO_Nigeria.xls
+FM.LBL.GDP.MQMY.ZS,Money and Quasi Money as % of GDP,%,2021,28.55157593259384,MACRO_Nigeria.xls
+FM.LBL.GDP.MQMY.ZS,Money and Quasi Money as % of GDP,%,2022,28.71431423174252,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2020,1.9757871554029613,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2001,27.298448935812775,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2002,17.848401103740024,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2005,23.71022106759801,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2021,1.9946351111411922,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2022,2.353467036914522,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2023,3.0978540303922926,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2024,5.292718403017814,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2025,4.277799732455312,MACRO_Nigeria.xls
+GC.REV.TOTL.GD.ZS,Total Revenue and Grants,% GDP,2026,3.8193443824730053,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2020,5.381574253889563,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2001,30.481177579971796,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2002,19.914305765783098,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2005,24.40007758940118,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2021,5.7418200087868225,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2022,5.46650516739783,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2023,5.925983311222263,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2024,6.76790976857794,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2025,6.0420976949620275,MACRO_Nigeria.xls
+GC.XPN.TOTL.GD.ZS,Total Expenditure and Net Lending,% GDP,2026,8.23259717483571,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2020,-3.405787098486602,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2001,-3.1827286441590172,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2002,-2.065904662043074,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2005,-0.6898565218031661,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2021,-3.7471848976456306,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2022,-3.113038130483309,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2023,-2.82812928082997,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2024,-1.4751913655601268,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2025,-1.7642979625067168,MACRO_Nigeria.xls
+GC.BAL.CASH.GD.ZS,Overall Deficit (-) / Surplus (+),% GDP,2026,-4.413252792362705,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2020,-19.277861946195827,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2001,8.779838654290145,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2002,-15.339705489332587,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2005,13.068712755288985,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2021,-19.501784920522056,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2022,-1.2095761066700277,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2023,4.167509824612935,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2024,-6.8114669286461975,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2025,4.081622395028475,MACRO_Nigeria.xls
+TG.WEO.TXG.ZG,Exports Volume Growth (Goods),%,2026,-2.83841651479743,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2020,0.3071461050756312,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2001,37.74860564799292,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2002,-3.121966442932603,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2005,43.99738680387915,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2021,-27.971956496742607,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2022,-9.215546582100004,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2023,-8.427282762575004,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2024,5.236455199403338,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2025,-1.1954503110069794,MACRO_Nigeria.xls
+TG.WEO.TMG.ZG,Imports Volume Growth (Goods),%,2026,0.04766161191027152,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2020,-18.43873913310901,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2001,-6.452092306058049,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2002,1.3215859896146895,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2005,16.71457009885731,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2021,18.748034739268633,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2022,11.229221710846033,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2023,-6.821579638645673,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2024,0.9423263558756361,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2025,-4.389426907930812,MACRO_Nigeria.xls
+TG.WEO.TTT.ZG,Terms of Trade Growth,%,2026,-2.210918869350934,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2020,-15938665444.844004,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2001,2028947960.5721397,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2002,-7699395107.017,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2005,26188298975.38432,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2021,-3336846820.214488,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2022,3497017200.20802,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2023,6452270999.202105,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2024,19041030618.638165,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2025,14032753049.54265,MACRO_Nigeria.xls
+BG.CAB.CD,Current Account Balance,Million US $,2026,20802235345.91879,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2020,-2.6799282316323025,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2001,2.7406957442271302,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2002,-8.071841811776816,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2005,14.86839149015311,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2021,-0.5470564635563546,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2022,0.5405700571493859,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2023,1.3239568685505398,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2024,7.5532538037964985,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2025,4.823787703796707,MACRO_Nigeria.xls
+BG.WEO.ADB.CAB.GDP.ZS,Current Account Balance,% GDP,2026,5.538023435648012,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2020,6.064455575168194,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2005,10.326600429680024,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2021,7.154474624995999,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2022,5.701532114812184,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2023,6.0360339386872734,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2024,5.874909599814027,MACRO_Nigeria.xls
+FI.RES.TOTL.MO,External Reserves,months of imports,2025,6.328681493973987,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2020,32.66718011991009,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2001,10.824927858275679,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2002,14.269428169326131,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2005,28.549385583915505,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2021,21.146088682804113,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2022,14.844895148916004,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2023,20.55956616285383,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2024,23.0855027383997,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2025,24.840724484875025,MACRO_Nigeria.xls
+DT.WEO.TDS.PAI.EXP.ZS,Debt Service,% exports,2026,20.757002660871546,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2020,16.004793545454035,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2001,28.826656032891247,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2002,23.41730924852098,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2005,14.009497555431452,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2021,16.507840835917232,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2022,16.55489236455244,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2023,21.077498597987308,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2024,40.47450772126553,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2025,36.794434467237124,MACRO_Nigeria.xls
+DT.WEO.ADB.DOD.GDP.ZS,External Debt,% GDP,2026,32.084973547402264,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2020,3555835000,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2001,1082610000,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2002,4707206000,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2005,7581764000,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2021,6145656000.0,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2022,3567582000.0,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2023,4900183000,MACRO_Nigeria.xls
+DT.NFL.TOTL.CD.ADB,Net Total Financial Flows,Million US $,2024,5386378000,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2020,3377306877,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2001,167820000,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2002,299546233,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2005,6401794000,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2021,3530076691.0,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2022,4408933911.0,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2023,3597525232,MACRO_Nigeria.xls
+DT.ODA.ALLD.CD.ADB,Net Official Development Assistance,Million US $,2024,4131787473.0000005,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2020,2385000000,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2001,1277000000,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2002,2040000000,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2005,4978000000,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2021,3313000000.0,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2022,895000000.0,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2023,1873000000,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2024,1614000000,MACRO_Nigeria.xls
+BN.KLT.DINV.CD.ADB,Net Foreign Direct Investment,Million US $,2025,4005000000,MACRO_Nigeria.xls

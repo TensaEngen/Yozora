@@ -38,6 +38,45 @@ The snapshot URLs are recorded in cleaned CSVs where applicable.
 - `minimum_wage_by_state.csv`
 - `minimum_wage_policy.csv`
 - `tax_bands.csv`
+- `macro_indicators.csv`
+- `sdg_indicators.csv`
+- `observation_metadata_lookup.csv`
+- `observation_national_divisions.csv`
+- `observation_state_panel.csv`
+- `observation_national_2009_2002_onwards.csv`
+- `observation_national_monthly_averages.csv`
+- `observation_state_monthly_averages.csv`
+- `observation_national_2009_monthly_averages.csv`
+
+### Observation Data Notes
+
+The observation workbook contains location, item, indicator, and measure metadata in
+separate rows. `observation_metadata_lookup.csv` maps the workbook columns to
+`region_code`, `location_name`, `item_code`, `item_name`, `indicator_code`,
+`indicator_name`, `measure_code`, `measure_name`, and `unit`.
+
+The cleaned observations are kept in two panels:
+
+- `observation_national_divisions.csv`: Nigeria national CPI divisions and selected
+  housing/utility components, tagged by `measure_name` and `base_period`.
+- `observation_state_panel.csv`: state-level All Items and Food observations for
+  regional comparisons.
+
+The panels are tidy/long rather than cross-base pivots. `base_period` identifies
+whether a value belongs to the September 1985, May 2003, November 2009, or 2024
+base. Index levels with different bases should not be mixed in one pivot or model.
+The workbook's 2024 series is rebased/identified separately; the NBS rebased CPI
+is reported with 2024 = 100 and 2023 weights, so pre- and post-rebasing levels
+need separate handling or growth-rate comparisons.
+
+`observation_national_2009_2002_onwards.csv` is the dedicated national
+November 2009-base export beginning in 2002. It contains 100 item codes and
+11,065 observations, subject to sparse coverage for some item codes.
+
+The monthly-average outputs average observations for each
+item/month/region/measure/base-period combination. The workbook observations
+are already monthly, so normally `observation_count` is 1 and
+`monthly_average` equals the source value.
 
 The raw HTML is read-only source material. Cleaning outputs should not silently
 overwrite raw snapshots.

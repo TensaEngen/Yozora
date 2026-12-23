@@ -1,0 +1,646 @@
+region_code,location_name,item_code,item_name,indicator_code,indicator_name,measure_code,measure_name,unit
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M13,12-Month Average,
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M5,12-Month average change (%),%
+NG,Nigeria,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M13,12-Month Average,
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M5,12-Month average change (%),%
+NG,Nigeria,KN.I2,All Items less Farm Produce,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,KN.I3,All Items less Farm Produce and Energy,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I3,All Items less Farm Produce and Energy,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I3,All Items less Farm Produce and Energy,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,KN.I4,Imported Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I4,Imported Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,10015,Wheat Flour,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,10016,Rice,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,10122,Semovita golden,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,10132,Bread Sliced,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,10136,Cake,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,10141,Biscuit,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,11335,Frozen Fish,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,11342,Canned Meat,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,12017,Preserved Milk and other,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,16203,Other Edible Oils,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,17200,Canned Vegetables,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,17304,"Tea, Coffee,Chocolate",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,18101,Sugar,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,19104,Spirit,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,19301,Cured Tobacco Leaf,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I6,Food And Non Alcoholic Beverages,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I6,Food And Non Alcoholic Beverages,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I6,Food And Non Alcoholic Beverages,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M13,12-Month Average,
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M5,12-Month average change (%),%
+NG,Nigeria,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,111,Bread and Cereals,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,111,Bread and Cereals,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,10131,Bread Unslicd,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10133,Cabin Biscuit,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,14021,Cassava flour,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10100,Corn Flakes,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10124,Corn Flour,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10117,Custard,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10006,Eko,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10030,Fritters puff,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,14004,Gari white,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,14005,Gari yellow,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,14023,Guinea corn,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.10016,Imported Rice,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10024,Maize grain,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,14025,Maize paste,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10028,Millet,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,15112,Plantain flour,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10123,Pop Corn,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10017,Rice Agric,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10018,Rice Local,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10031,Sausage beef,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.10122,Semovita,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,10027,Sorghium,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,14002,Yam flour,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,112,Meat,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,112,Meat,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,113,Fish,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,113,Fish,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,114,"Milk, cheese and eggs",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,114,"Milk, cheese and eggs",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,115,Oils and fats,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,115,Oils and fats,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,116,Fruit,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,116,Fruit,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,117,Vegetables,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,117,Vegetables,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,118,"Potatoes,Yam & Other Tubers",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,118,"Potatoes,Yam & Other Tubers",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,119,Food products n.e.c.,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,119,Food products n.e.c.,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,121,"Coffee, tea and cocoa",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,121,"Coffee, tea and cocoa",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,122,Soft Drinks,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,122,Soft Drinks,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I7,"Alcoholic Beverage, Tobacco and Narcotics",KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I7,"Alcoholic Beverage, Tobacco and Narcotics",KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I7,"Alcoholic Beverage, Tobacco and Narcotics",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I7,"Alcoholic Beverage, Tobacco and Narcotics",KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,211,Spirits,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,211,Spirits,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,212,Wine,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,212,Wine,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,220,Tobacco,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,220,Tobacco,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,230,Narcotics,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,230,Narcotics,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I8,Clothing and Footwear,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I8,Clothing and Footwear,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I8,Clothing and Footwear,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I8,Clothing and Footwear,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,311,"Clothing materials, other articles of clothing and clothing accessories",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,312,Garments,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,312,Garments,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,314,"Cleaning, repair and hire of clothing",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,314,"Cleaning, repair and hire of clothing",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,321,Shoes and other footwear,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,321,Shoes and other footwear,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,322,Repair & hire of Footwear,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,322,Repair & hire of Footwear,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I9,"Housing Water, Electricity, Gas and Other Fuel",KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I9,"Housing Water, Electricity, Gas and Other Fuel",KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I9,"Housing Water, Electricity, Gas and Other Fuel",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I9,"Housing Water, Electricity, Gas and Other Fuel",KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,411,Actual and imputed rentals for housing,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,411,Actual and imputed rentals for housing,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,441,Water supply,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,441,Water supply,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,442,Miscellaneous services relating to the dwelling,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,442,Miscellaneous services relating to the dwelling,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,451,Electricity,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,451,Electricity,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,452,"Gas,",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,452,"Gas,",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,453,Liquid Fuel,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,453,Liquid Fuel,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,454,Solid Fuels,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,454,Solid Fuels,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I10,Furnishings & Household Equipment Maintenance,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I10,Furnishings & Household Equipment Maintenance,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I10,Furnishings & Household Equipment Maintenance,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I10,Furnishings & Household Equipment Maintenance,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,511,Furniture and furnishings,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,511,Furniture and furnishings,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,512,Carpets and other floor coverings,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,512,Carpets and other floor coverings,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,513,Repair of Furniture,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,513,Repair of Furniture,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,520,Household textiles,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,520,Household textiles,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,531,Major household appliances whether electric or not,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,531,Major household appliances whether electric or not,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,533,Repair of household appliances,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,533,Repair of household appliances,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,540,"Glassware, tableware and household utensils",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,540,"Glassware, tableware and household utensils",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,561,Non-durable household goods,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,561,Non-durable household goods,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,562,Domestic services and household services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,562,Domestic services and household services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I11,Health,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I11,Health,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I11,Health,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I11,Health,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,611,Pharmaceutical products,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,611,Pharmaceutical products,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,621,Medical Services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,621,Medical Services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,622,Dental services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,622,Dental services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,623,Paramedical services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,623,Paramedical services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,630,Hospital services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,630,Hospital services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I12,Transport,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I12,Transport,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I12,Transport,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I12,Transport,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,711,Motor cars,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,711,Motor cars,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,712,Motor cycles,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,712,Motor cycles,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,713,Bicycles,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,713,Bicycles,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,721,Vehicle Spare Parts,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,721,Vehicle Spare Parts,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,722,Fuels and lubricants for personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,722,Fuels and lubricants for personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,723,Maintenance and repair of personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,723,Maintenance and repair of personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,724,Other services in respect of personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,724,Other services in respect of personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,732,Passenger transport by road,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,732,Passenger transport by road,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,733,Passenger transport by air,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,733,Passenger transport by air,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,734,Passenger transport by sea and inland waterway,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,734,Passenger transport by sea and inland waterway,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I13,Communication,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I13,Communication,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I13,Communication,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,810,Postal services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,810,Postal services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,820,Telephone and telefax equipment,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,820,Telephone and telefax equipment,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,831,Telephone and telefax services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,831,Telephone and telefax services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I14,Recreation and Culture,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I14,Recreation and Culture,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I14,Recreation and Culture,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I14,Recreation and Culture,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,911,"Audio-visual, photographic and information processing equipment",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,911,"Audio-visual, photographic and information processing equipment",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,912,Photographic Development,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,912,Photographic Development,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,922,Musical Instrument,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,922,Musical Instrument,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,941,Recreational and sporting services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,941,Recreational and sporting services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,943,Games of chance,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,943,Games of chance,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I15,Education,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I15,Education,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I15,Education,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,1011,Books & Stationeries,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1011,Books & Stationeries,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I16,Restaurant & Hotels,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I16,Restaurant & Hotels,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I16,Restaurant & Hotels,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,1111,Catering services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1111,Catering services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,1112,Accommodation services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1112,Accommodation services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.I17,Miscellaneous Goods and Services,KN.N1,Composite Consumer Price Index,KN.M8,"Index, September 1985 = 100","Index, September 1985 = 100"
+NG,Nigeria,KN.I17,Miscellaneous Goods and Services,KN.N1,Composite Consumer Price Index,KN.M7,"Index, May 2003 = 100","Index, May 2003 = 100"
+NG,Nigeria,KN.I17,Miscellaneous Goods and Services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.I17,Miscellaneous Goods and Services,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,1211,Hairdressing salons and personal grooming establishments,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1211,Hairdressing salons and personal grooming establishments,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,1213,"Appliances, articles and products for personal care",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1213,"Appliances, articles and products for personal care",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,1231,"Jewellery, clocks and watches",KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1231,"Jewellery, clocks and watches",KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,1251,Insurance and Financial Services,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1251,Insurance and Financial Services,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,1271,Other services n.e.c.,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,1271,Other services n.e.c.,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG,Nigeria,KN.AA1,Sum of Weighted Components,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG,Nigeria,KN.AA2,All Items / Sum of Weighted Components (%),KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AB,Abia,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AB,Abia,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AB,Abia,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AB,Abia,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AB,Abia,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AB,Abia,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AB,Abia,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AB,Abia,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-FC,Abuja,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-FC,Abuja,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-FC,Abuja,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-FC,Abuja,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-FC,Abuja,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-FC,Abuja,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-FC,Abuja,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-FC,Abuja,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AD,Adamawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AD,Adamawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AD,Adamawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AD,Adamawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AD,Adamawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AD,Adamawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AD,Adamawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AD,Adamawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AK,Akwa Ibom,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AK,Akwa Ibom,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AK,Akwa Ibom,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AK,Akwa Ibom,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AK,Akwa Ibom,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AK,Akwa Ibom,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AK,Akwa Ibom,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AK,Akwa Ibom,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AN,Anambra,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AN,Anambra,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AN,Anambra,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AN,Anambra,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-AN,Anambra,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-AN,Anambra,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-AN,Anambra,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-AN,Anambra,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BA,Bauchi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BA,Bauchi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BA,Bauchi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BA,Bauchi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BA,Bauchi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BA,Bauchi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BA,Bauchi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BA,Bauchi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BY,Bayelsa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BY,Bayelsa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BY,Bayelsa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BY,Bayelsa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BY,Bayelsa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BY,Bayelsa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BY,Bayelsa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BY,Bayelsa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BE,Benue,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BE,Benue,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BE,Benue,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BE,Benue,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BE,Benue,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BE,Benue,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BE,Benue,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BE,Benue,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BO,Borno,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BO,Borno,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BO,Borno,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BO,Borno,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-BO,Borno,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-BO,Borno,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-BO,Borno,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-BO,Borno,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-CR,Cross River,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-CR,Cross River,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-CR,Cross River,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-CR,Cross River,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-CR,Cross River,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-CR,Cross River,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-CR,Cross River,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-CR,Cross River,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-DE,Delta,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-DE,Delta,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-DE,Delta,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-DE,Delta,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-DE,Delta,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-DE,Delta,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-DE,Delta,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-DE,Delta,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-EB,Ebonyi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-EB,Ebonyi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-EB,Ebonyi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-EB,Ebonyi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-EB,Ebonyi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-EB,Ebonyi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-EB,Ebonyi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-EB,Ebonyi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-ED,Edo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-ED,Edo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-ED,Edo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-ED,Edo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-ED,Edo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-ED,Edo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-ED,Edo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-ED,Edo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-EK,Ekiti,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-EK,Ekiti,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-EK,Ekiti,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-EK,Ekiti,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-EK,Ekiti,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-EK,Ekiti,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-EK,Ekiti,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-EK,Ekiti,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-EN,Enugu,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-EN,Enugu,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-EN,Enugu,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-EN,Enugu,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-EN,Enugu,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-EN,Enugu,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-EN,Enugu,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-EN,Enugu,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-GO,Gombe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-GO,Gombe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-GO,Gombe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-GO,Gombe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-GO,Gombe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-GO,Gombe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-GO,Gombe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-GO,Gombe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-IM,Imo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-IM,Imo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-IM,Imo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-IM,Imo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-IM,Imo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-IM,Imo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-IM,Imo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-IM,Imo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-JI,Jigawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-JI,Jigawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-JI,Jigawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-JI,Jigawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-JI,Jigawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-JI,Jigawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-JI,Jigawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-JI,Jigawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KD,Kaduna,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KD,Kaduna,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KD,Kaduna,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KD,Kaduna,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KD,Kaduna,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KD,Kaduna,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KD,Kaduna,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KD,Kaduna,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KN,Kano,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KN,Kano,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KN,Kano,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KN,Kano,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KN,Kano,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KN,Kano,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KN,Kano,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KN,Kano,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KT,Katsina,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KT,Katsina,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KT,Katsina,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KT,Katsina,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KT,Katsina,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KT,Katsina,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KT,Katsina,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KT,Katsina,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KE,Kebbi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KE,Kebbi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KE,Kebbi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KE,Kebbi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KE,Kebbi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KE,Kebbi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KE,Kebbi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KE,Kebbi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KO,Kogi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KO,Kogi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KO,Kogi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KO,Kogi,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KO,Kogi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KO,Kogi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KO,Kogi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KO,Kogi,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KW,Kwara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KW,Kwara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KW,Kwara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KW,Kwara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-KW,Kwara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-KW,Kwara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-KW,Kwara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-KW,Kwara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-LA,Lagos,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-LA,Lagos,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-LA,Lagos,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-LA,Lagos,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-LA,Lagos,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-LA,Lagos,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-LA,Lagos,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-LA,Lagos,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-NA,Nassarawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-NA,Nassarawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-NA,Nassarawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-NA,Nassarawa,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-NA,Nassarawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-NA,Nassarawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-NA,Nassarawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-NA,Nassarawa,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-NI,Niger,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-NI,Niger,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-NI,Niger,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-NI,Niger,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-NI,Niger,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-NI,Niger,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-NI,Niger,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-NI,Niger,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-OG,Ogun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-OG,Ogun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-OG,Ogun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-OG,Ogun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-OG,Ogun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-OG,Ogun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-OG,Ogun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-OG,Ogun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-ON,Ondo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-ON,Ondo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-ON,Ondo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-ON,Ondo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-ON,Ondo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-ON,Ondo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-ON,Ondo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-ON,Ondo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-OS,Osun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-OS,Osun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-OS,Osun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-OS,Osun,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-OS,Osun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-OS,Osun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-OS,Osun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-OS,Osun,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-OY,Oyo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-OY,Oyo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-OY,Oyo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-OY,Oyo,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-OY,Oyo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-OY,Oyo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-OY,Oyo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-OY,Oyo,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-PL,Plateau,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-PL,Plateau,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-PL,Plateau,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-PL,Plateau,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-PL,Plateau,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-PL,Plateau,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-PL,Plateau,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-PL,Plateau,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-RI,Rivers,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-RI,Rivers,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-RI,Rivers,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-RI,Rivers,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-RI,Rivers,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-RI,Rivers,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-RI,Rivers,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-RI,Rivers,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-SO,Sokoto,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-SO,Sokoto,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-SO,Sokoto,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-SO,Sokoto,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-SO,Sokoto,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-SO,Sokoto,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-SO,Sokoto,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-SO,Sokoto,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-TA,Taraba,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-TA,Taraba,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-TA,Taraba,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-TA,Taraba,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-TA,Taraba,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-TA,Taraba,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-TA,Taraba,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-TA,Taraba,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-YO,Yobe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-YO,Yobe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-YO,Yobe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-YO,Yobe,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-YO,Yobe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-YO,Yobe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-YO,Yobe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-YO,Yobe,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-ZA,Zamfara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-ZA,Zamfara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-ZA,Zamfara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-ZA,Zamfara,KN.I1,All Items,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG-ZA,Zamfara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M1,"Index, Nov 2009 = 100","Index, Nov 2009 = 100"
+NG-ZA,Zamfara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M3,Month-on change (%),%
+NG-ZA,Zamfara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M4,Year-on change (%),%
+NG-ZA,Zamfara,KN.I5,Food,KN.N1,Composite Consumer Price Index,KN.M14,"Index, 2024 = 100","Index, 2024 = 100"
+NG,Nigeria,10015,Wheat Flour,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10016,Rice,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10122,Semovita golden,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10132,Bread Sliced,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10136,Cake,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10141,Biscuit,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,11335,Frozen Fish,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,11342,Canned Meat,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,12017,Preserved Milk and other,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,16203,Other Edible Oils,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,17200,Canned Vegetables,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,17304,"Tea, Coffee,Chocolate",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,18101,Sugar,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,19104,Spirit,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,19301,Cured Tobacco Leaf,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,111,Bread and Cereals,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10131,Bread Unslicd,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10133,Cabin Biscuit,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,14021,Cassava flour,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10100,Corn Flakes,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10124,Corn Flour,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10117,Custard,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10006,Eko,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10030,Fritters puff,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,14004,Gari white,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,14005,Gari yellow,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,14023,Guinea corn,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,KN.10016,Imported Rice,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10024,Maize grain,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,14025,Maize paste,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10028,Millet,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,15112,Plantain flour,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10123,Pop Corn,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10017,Rice Agric,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10018,Rice Local,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10031,Sausage beef,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,KN.10122,Semovita,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,10027,Sorghium,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,14002,Yam flour,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,112,Meat,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,113,Fish,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,114,"Milk, cheese and eggs",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,115,Oils and fats,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,116,Fruit,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,117,Vegetables,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,118,"Potatoes,Yam & Other Tubers",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,119,Food products n.e.c.,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,121,"Coffee, tea and cocoa",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,122,Soft Drinks,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,211,Spirits,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,212,Wine,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,220,Tobacco,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,230,Narcotics,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,312,Garments,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,314,"Cleaning, repair and hire of clothing",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,321,Shoes and other footwear,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,322,Repair & hire of Footwear,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,411,Actual and imputed rentals for housing,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,441,Water supply,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,442,Miscellaneous services relating to the dwelling,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,451,Electricity,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,452,"Gas,",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,453,Liquid Fuel,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,454,Solid Fuels,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,511,Furniture and furnishings,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,512,Carpets and other floor coverings,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,513,Repair of Furniture,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,520,Household textiles,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,531,Major household appliances whether electric or not,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,533,Repair of household appliances,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,540,"Glassware, tableware and household utensils",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,561,Non-durable household goods,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,562,Domestic services and household services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,611,Pharmaceutical products,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,621,Medical Services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,622,Dental services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,623,Paramedical services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,630,Hospital services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,711,Motor cars,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,712,Motor cycles,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,713,Bicycles,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,721,Vehicle Spare Parts,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,722,Fuels and lubricants for personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,723,Maintenance and repair of personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,724,Other services in respect of personal transport equipment,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,732,Passenger transport by road,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,733,Passenger transport by air,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,734,Passenger transport by sea and inland waterway,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,810,Postal services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,820,Telephone and telefax equipment,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,831,Telephone and telefax services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,911,"Audio-visual, photographic and information processing equipment",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,912,Photographic Development,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,941,Recreational and sporting services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,943,Games of chance,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1011,Books & Stationeries,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1111,Catering services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1112,Accommodation services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1211,Hairdressing salons and personal grooming establishments,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1213,"Appliances, articles and products for personal care",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1231,"Jewellery, clocks and watches",KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1251,Insurance and Financial Services,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",
+NG,Nigeria,1271,Other services n.e.c.,KN.N1,Composite Consumer Price Index,KN.M6,"Weight, 2009 = 100",

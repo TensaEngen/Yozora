@@ -6,25 +6,36 @@ __pycache__/
 venv/
 env/
 
+# Virtual environment executables and metadata
+.venv/**
+
 # Test and coverage output
 .tests/
-tests/
 .pytest_cache/
 .coverage
 coverage.xml
 htmlcov/
 
 # Editors and operating systems
-.vscode/
 .idea/
 *.swp
 .DS_Store
 Thumbs.db
 
+# VS Code workspace state
+.vscode/*
+!.vscode/settings.json
+
 # Local environment and secrets
 .env
 .env.*
 !.env.example
+
+# Downloaded or fixed temporary Excel workbooks
+data/raw/fixed_obs.xlsx
+data/processed/fixed_obs.xlsx
+*.xlsx~
+*.xls~
 
 # Build and packaging output
 build/

@@ -1,0 +1,117 @@
+goal_sheet,indicator_code,indicator_description,period,value,source_url
+SDG1_NGA,SI.POV.DAY1,Proportion of population living below the international poverty line of US$ 3.00 (PPP) per day,2005,51.1,SDG_Nigeria.xls
+SDG1_NGA,SI.POV.DAY1,Proportion of population living below the international poverty line of US$ 3.00 (PPP) per day,2010,38.5,SDG_Nigeria.xls
+SDG1_NGA,SI.POV.DAY1,Proportion of population living below the international poverty line of US$ 3.00 (PPP) per day,2025,41.8,SDG_Nigeria.xls
+SDG1_NGA,SI.POV.NAHC,Proportion of population living below the national poverty line (%),2025,56.2,SDG_Nigeria.xls
+SDG1_NGA,SN.ITK.DEFC,Prevalence of undernourishment (%),2005,9.1,SDG_Nigeria.xls
+SDG1_NGA,SN.ITK.DEFC,Prevalence of undernourishment (%),2010,10.5,SDG_Nigeria.xls
+SDG1_NGA,SN.ITK.DEFC,Prevalence of undernourishment (%),2025,22.2,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.STUNT,Proportion of children moderately or severely stunted (%),2005,38.2,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.STUNT,Proportion of children moderately or severely stunted (%),2010,35.6,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.STUNT,Proportion of children moderately or severely stunted (%),2025,31.4,SDG_Nigeria.xls
+SDG1_NGA,AG.PRD.ORTIND,Agriculture orientation index for government expenditures,2005,0.15,SDG_Nigeria.xls
+SDG1_NGA,AG.PRD.ORTIND,Agriculture orientation index for government expenditures,2010,0.11,SDG_Nigeria.xls
+SDG1_NGA,AG.PRD.ORTIND,Agriculture orientation index for government expenditures,2025,0.16,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.AGRL,Total official flows for agriculture (Millions of Constant 2023 US$),2005,33.905875,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.AGRL,Total official flows for agriculture (Millions of Constant 2023 US$),2010,128.921163,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.AGRL,Total official flows for agriculture (Millions of Constant 2023 US$),2025,558.275482,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.MORT,Maternal mortality ratio,2005,1059.81029,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.MORT,Maternal mortality ratio,2010,1093.74333,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.MORT,Maternal mortality ratio,2025,992.82921,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.BRTC,Proportion of births attended by skilled health personnel (%),2005,35.2,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.BRTC,Proportion of births attended by skilled health personnel (%),2010,34.4,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.BRTC,Proportion of births attended by skilled health personnel (%),2025,45.7,SDG_Nigeria.xls
+SDG1_NGA,SH.DYN.MORT,"Under-five mortality rate (deaths per 1,000 live births)",2005,145.8401293,SDG_Nigeria.xls
+SDG1_NGA,SH.DYN.MORT,"Under-five mortality rate (deaths per 1,000 live births)",2010,126.3399096,SDG_Nigeria.xls
+SDG1_NGA,SH.DYN.MORT,"Under-five mortality rate (deaths per 1,000 live births)",2025,115.6494336,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.MALR,"Malaria incidence per 1,000 population at risk",2005,395.89714,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.MALR,"Malaria incidence per 1,000 population at risk",2010,363.35818,SDG_Nigeria.xls
+SDG1_NGA,SH.STA.MALR,"Malaria incidence per 1,000 population at risk",2025,294.25179,SDG_Nigeria.xls
+SDG1_NGA,SE.TOT.PRFL.PRM.RE,Proportion of children and young people at the end of primary achieving a minimum proficiency level in: Reading (%),2025,19.97,SDG_Nigeria.xls
+SDG1_NGA,SE.TOT.PRFL.PRM.MA.TO,Proportion of children and young people at the end of primary achieving  a minimum proficiency level in: Maths (%),2025,11.41,SDG_Nigeria.xls
+SDG1_NGA,SE.GPI.TRATEA.PRM,"Adjusted gender parity index  of teachers with the minimum required qualifications, primary (Ratio)",2005,1.35687,SDG_Nigeria.xls
+SDG1_NGA,SE.GPI.TRATEA.PRM,"Adjusted gender parity index  of teachers with the minimum required qualifications, primary (Ratio)",2010,1.14887,SDG_Nigeria.xls
+SDG1_NGA,SE.GPI.TRATEA.PRM,"Adjusted gender parity index  of teachers with the minimum required qualifications, primary (Ratio)",2025,0.95422,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.SCHIPSL,Total official flows for scholarships (Millions of Constant 2023 US$),2010,1.695344,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.SCHIPSL,Total official flows for scholarships (Millions of Constant 2023 US$),2025,16.68178,SDG_Nigeria.xls
+SDG1_NGA,SG.GEN.PARL,Proportion of seats held by women in national parliaments (% of total number of seats),2005,4.72,SDG_Nigeria.xls
+SDG1_NGA,SG.GEN.PARL,Proportion of seats held by women in national parliaments (% of total number of seats),2010,6.98,SDG_Nigeria.xls
+SDG1_NGA,SG.GEN.PARL,Proportion of seats held by women in national parliaments (% of total number of seats),2025,3.89,SDG_Nigeria.xls
+SDG1_NGA,SH.FPL.INFMCU,Proportion of women who make their own informed decisions regarding contraceptive use (% of women aged 15-49 years),2010,81.6,SDG_Nigeria.xls
+SDG1_NGA,SH.FPL.INFMCU,Proportion of women who make their own informed decisions regarding contraceptive use (% of women aged 15-49 years),2025,66.5,SDG_Nigeria.xls
+SDG1_NGA,SH.FPL.INFMRH,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),2010,66.9,SDG_Nigeria.xls
+SDG1_NGA,SH.FPL.INFMRH,Proportion of women who make their own informed decisions regarding reproductive health care (% of women aged 15-49 years),2025,48.7,SDG_Nigeria.xls
+SDG1_NGA,SH.H2O.SAFE,"Proportion of population using safely managed drinking water services, (%)",2005,16.3721199,SDG_Nigeria.xls
+SDG1_NGA,SH.H2O.SAFE,"Proportion of population using safely managed drinking water services, (%)",2010,21.18334389,SDG_Nigeria.xls
+SDG1_NGA,SH.H2O.SAFE,"Proportion of population using safely managed drinking water services, (%)",2025,29.90459824,SDG_Nigeria.xls
+SDG1_NGA,ER.H2O.STRESS,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),2005,8.97,SDG_Nigeria.xls
+SDG1_NGA,ER.H2O.STRESS,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),2010,29.71,SDG_Nigeria.xls
+SDG1_NGA,ER.H2O.STRESS,Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (%),2025,29.71,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.WASHL,Total official development assistance for water supply and sanitation (Millions of Constant 2023 US$),2005,45.928187,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.WASHL,Total official development assistance for water supply and sanitation (Millions of Constant 2023 US$),2010,123.056828,SDG_Nigeria.xls
+SDG1_NGA,DC.TOF.WASHL,Total official development assistance for water supply and sanitation (Millions of Constant 2023 US$),2025,75.932218,SDG_Nigeria.xls
+SDG1_NGA,EG.ELC.ACCS,Proportion of population with access to electricity (%),2005,46.8,SDG_Nigeria.xls
+SDG1_NGA,EG.ELC.ACCS,Proportion of population with access to electricity (%),2010,48,SDG_Nigeria.xls
+SDG1_NGA,EG.ELC.ACCS,Proportion of population with access to electricity (%),2025,62.5,SDG_Nigeria.xls
+SDG1_NGA,EG.EGY.CLEAN,Proportion of population with primary reliance on clean fuels and technology (%),2005,0,SDG_Nigeria.xls
+SDG1_NGA,EG.EGY.CLEAN,Proportion of population with primary reliance on clean fuels and technology (%),2010,4,SDG_Nigeria.xls
+SDG1_NGA,EG.EGY.CLEAN,Proportion of population with primary reliance on clean fuels and technology (%),2025,28,SDG_Nigeria.xls
+SDG1_NGA,EG.FEC.RNEW,Renewable energy share in the total final energy consumption (%),2005,56.55,SDG_Nigeria.xls
+SDG1_NGA,EG.FEC.RNEW,Renewable energy share in the total final energy consumption (%),2010,61.26,SDG_Nigeria.xls
+SDG1_NGA,EG.FEC.RNEW,Renewable energy share in the total final energy consumption (%),2025,52.67,SDG_Nigeria.xls
+SDG1_NGA,NY.GDP.PCAP,Annual growth rate of real GDP per capita (%),2005,3.5,SDG_Nigeria.xls
+SDG1_NGA,NY.GDP.PCAP,Annual growth rate of real GDP per capita (%),2010,6.7,SDG_Nigeria.xls
+SDG1_NGA,NY.GDP.PCAP,Annual growth rate of real GDP per capita (%),2025,1.9,SDG_Nigeria.xls
+SDG1_NGA,SL.TLF.1524.UEM,"Unemployment rate, (aged 15-24) (%)",2025,5.45,SDG_Nigeria.xls
+SDG1_NGA,SL.TLF.25UP.UEM,"Unemployment rate, (aged 25 & over) (%)",2025,2.7,SDG_Nigeria.xls
+SDG1_NGA,SL.TLF.NEET,"Proportion of youth not in education, employment or training (%)",2025,11.91,SDG_Nigeria.xls
+SDG2_NGA,NV.IND.MANFPC,Manufacturing value added per capita (constant 2015 US$),2005,186.74,SDG_Nigeria.xls
+SDG2_NGA,NV.IND.MANFPC,Manufacturing value added per capita (constant 2015 US$),2010,179.37,SDG_Nigeria.xls
+SDG2_NGA,NV.IND.MANFPC,Manufacturing value added per capita (constant 2015 US$),2025,238.4,SDG_Nigeria.xls
+SDG2_NGA,SL.TLF.MANF,Manufacturing employment as a proportion of total employment (%),2005,9.81,SDG_Nigeria.xls
+SDG2_NGA,SL.TLF.MANF,Manufacturing employment as a proportion of total employment (%),2025,8.78,SDG_Nigeria.xls
+SDG2_NGA,EN.ATM.CO2,Carbon dioxide emissions from fuel combustion (millions of tonnes),2005,57.33,SDG_Nigeria.xls
+SDG2_NGA,EN.ATM.CO2,Carbon dioxide emissions from fuel combustion (millions of tonnes),2010,59.52,SDG_Nigeria.xls
+SDG2_NGA,EN.ATM.CO2,Carbon dioxide emissions from fuel combustion (millions of tonnes),2025,97.53,SDG_Nigeria.xls
+SDG2_NGA,DC.TOF.INFRAL,Total official flows for infrastructure  (Millions of Constant 2023 US$),2005,111.623342,SDG_Nigeria.xls
+SDG2_NGA,DC.TOF.INFRAL,Total official flows for infrastructure  (Millions of Constant 2023 US$),2010,481.811441,SDG_Nigeria.xls
+SDG2_NGA,DC.TOF.INFRAL,Total official flows for infrastructure  (Millions of Constant 2023 US$),2025,927.138482,SDG_Nigeria.xls
+SDG2_NGA,SL.EMP.GTOTL,Labour share of GDP (%),2005,65.3,SDG_Nigeria.xls
+SDG2_NGA,SL.EMP.GTOTL,Labour share of GDP (%),2010,64.5,SDG_Nigeria.xls
+SDG2_NGA,SL.EMP.GTOTL,Labour share of GDP (%),2025,75.2,SDG_Nigeria.xls
+SDG2_NGA,DC.TRF.TOTL,Total assistance for development (Millions of current US$),2005,7581.76,SDG_Nigeria.xls
+SDG2_NGA,DC.TRF.TOTL,Total assistance for development (Millions of current US$),2010,285.06,SDG_Nigeria.xls
+SDG2_NGA,DC.TRF.TOTL,Total assistance for development (Millions of current US$),2025,5359.34,SDG_Nigeria.xls
+SDG2_NGA,SI.RMT.COST,Average remittance costs of sending $200 to a receiving country as a proportion of the amount remitted (%),2025,4.3,SDG_Nigeria.xls
+SDG2_NGA,EN.LND.SLUM,Proportion of urban population living in slums (%),2025,56,SDG_Nigeria.xls
+SDG2_NGA,VC.DSR.MORT,Number of deaths due to disaster (number),2025,132,SDG_Nigeria.xls
+SDG2_NGA,VC.DSR.LSGP,Direct economic loss attributed to disasters relative to GDP (%),2025,0.031333569,SDG_Nigeria.xls
+SDG2_NGA,VC.DSR.MTMP,"Number of deaths and missing persons attributed to disasters per 100,000 population",2025,0.056730401,SDG_Nigeria.xls
+SDG2_NGA,SG.DSR.SILS,Proportion of local governments that adopt and implement local disaster risk reduction strategies in line with national disaster risk reduction strategies (%),2025,2.713178,SDG_Nigeria.xls
+SDG2_NGA,ER.MRN.MPA,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),2005,0,SDG_Nigeria.xls
+SDG2_NGA,ER.MRN.MPA,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),2010,0,SDG_Nigeria.xls
+SDG2_NGA,ER.MRN.MPA,Average proportion of Marine Key Biodiversity Areas (KBAs) covered by protected areas (%),2025,0,SDG_Nigeria.xls
+SDG2_NGA,AG.LND.FRST,Forest area as a proportion of total land area (%),2005,22.29,SDG_Nigeria.xls
+SDG2_NGA,AG.LND.FRST,Forest area as a proportion of total land area (%),2010,20.9,SDG_Nigeria.xls
+SDG2_NGA,AG.LND.FRST,Forest area as a proportion of total land area (%),2025,18.81,SDG_Nigeria.xls
+SDG2_NGA,AG.LND.FRSTCHG,Forest area annual net change rate (%),2005,-0.6,SDG_Nigeria.xls
+SDG2_NGA,AG.LND.FRSTCHG,Forest area annual net change rate (%),2025,-0.71,SDG_Nigeria.xls
+SDG2_NGA,ER.RSK.LST,Red List Index,2005,0.91927,SDG_Nigeria.xls
+SDG2_NGA,ER.RSK.LST,Red List Index,2010,0.91803,SDG_Nigeria.xls
+SDG2_NGA,ER.RSK.LST,Red List Index,2025,0.91474,SDG_Nigeria.xls
+SDG2_NGA,VC.PRS.UNSEC,Unsentenced detainees as a proportion of overall prison population (%),2005,72.71,SDG_Nigeria.xls
+SDG2_NGA,VC.PRS.UNSEC,Unsentenced detainees as a proportion of overall prison population (%),2010,71.78,SDG_Nigeria.xls
+SDG2_NGA,VC.PRS.UNSEC,Unsentenced detainees as a proportion of overall prison population (%),2025,66.84,SDG_Nigeria.xls
+SDG2_NGA,SG.REG.BRTH,Proportion of children under 5 years of age whose births have been registered with a civil authority (% of children under 5 years of age),2025,39.7,SDG_Nigeria.xls
+SDG2_NGA,GC.GOB.TAXD,Proportion of domestic budget funded by domestic taxes (% of GDP),2005,22.06479842,SDG_Nigeria.xls
+SDG2_NGA,GC.GOB.TAXD,Proportion of domestic budget funded by domestic taxes (% of GDP),2010,29.99737764,SDG_Nigeria.xls
+SDG2_NGA,GC.GOB.TAXD,Proportion of domestic budget funded by domestic taxes (% of GDP),2025,23.16207668,SDG_Nigeria.xls
+SDG2_NGA,BX.TRF.PWKR,Volume of remittances (in United States dollars) as a proportion of total GDP (%),2005,8.33383,SDG_Nigeria.xls
+SDG2_NGA,BX.TRF.PWKR,Volume of remittances (in United States dollars) as a proportion of total GDP (%),2010,5.38018,SDG_Nigeria.xls
+SDG2_NGA,BX.TRF.PWKR,Volume of remittances (in United States dollars) as a proportion of total GDP (%),2025,8.44081,SDG_Nigeria.xls
+SDG2_NGA,DT.TDS.DECT,Debt service as a proportion of exports of goods and services (%),2005,15.41074304,SDG_Nigeria.xls
+SDG2_NGA,DT.TDS.DECT,Debt service as a proportion of exports of goods and services (%),2010,0.376472989,SDG_Nigeria.xls
+SDG2_NGA,DT.TDS.DECT,Debt service as a proportion of exports of goods and services (%),2025,7.567897259,SDG_Nigeria.xls
+SDG2_NGA,IT.USE.ii99,Proportion of individuals using the Internet (%),2005,3.5,SDG_Nigeria.xls
+SDG2_NGA,IT.USE.ii99,Proportion of individuals using the Internet (%),2010,11.5,SDG_Nigeria.xls
+SDG2_NGA,IT.USE.ii99,Proportion of individuals using the Internet (%),2025,41.2,SDG_Nigeria.xls
