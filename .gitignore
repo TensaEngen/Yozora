@@ -11,6 +11,7 @@ env/
 
 # Test and coverage output
 .tests/
+tests/
 .pytest_cache/
 .coverage
 coverage.xml
