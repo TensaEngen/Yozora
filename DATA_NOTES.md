@@ -47,6 +47,21 @@ The snapshot URLs are recorded in cleaned CSVs where applicable.
 - `observation_national_monthly_averages.csv`
 - `observation_state_monthly_averages.csv`
 - `observation_national_2009_monthly_averages.csv`
+- `cpi_wage_master.csv`
+
+`cpi_wage_master.csv` is a tidy union of the national CPI, national divisions,
+and state CPI cleaned panels. CPI rows with the same geography, item, measure,
+base period, date, and value are de-duplicated across source panels and their
+source datasets are recorded. The file deliberately keeps CPI bases in separate
+rows; it does not create a comparable single CPI level across rebasings.
+
+The master file adds the secondary national minimum-wage history as an as-of
+year join. Historical wage effective dates are only year-grained in the source,
+so 2024 is approximated at the monthly policy month and the exact policy date is
+retained. Pre-2024 state wages are not invented; a secondary 2024 state wage
+snapshot is attached to 2024/2025 state CPI rows only where a state name matches.
+Wage fields do not turn this dataset into an official household purchasing-power
+or compliance dataset.
 
 ### Observation Data Notes
 
